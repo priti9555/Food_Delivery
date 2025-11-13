@@ -1,0 +1,53 @@
+[
+
+    {
+        "id": 1,
+        "name": "Doubla Beef Burger",
+        "price": "$9.67",
+        "image": "image/burger.png"
+
+    },
+    {
+     "id": 2,
+        "name": "Veggie Pizza",
+        "price": "$10.99",
+        "image": "image/sandwich.png"
+    },
+    {
+         "id": 3,
+        "name": "Spring Roll",
+        "price": "$13.45",
+        "image": "image/spring-roll.png"
+    },
+    {
+         "id": 5,
+        "name": "Spaghetti",
+        "price": "$9.67",
+        "image": "image/spaghetti.png"
+    },
+    {
+         "id": 5,
+        "name": "pizza",
+        "price": "$9.67",
+        "image": "image/pizza.png"
+    },
+    {
+         "id": 5,
+        "name": "lasagna",
+        "price": "$9.67",
+        "image": "image/lasagna.png"
+    },
+     {
+        "id": 1,
+        "name": "Doubla Beef Burger",
+        "price": "$9.67",
+        "image": "image/burger.png"
+
+    },
+    {
+         "id": 4,
+        "name": "Sandwich",
+        "price": "$9.67",
+        "image": "image/sandwich.png"
+    }
+]
